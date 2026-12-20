@@ -30,17 +30,26 @@ Database-driven reactive web apps with filtering, multi-entity queries (Aggregat
 
 ### Experience
 
-**Software Engineering Intern, ITG Software** (Summer 2025)  
+**Software Engineering Intern, ITG Software** (May–Aug 2025)  
 - Built 8 AWS Lambda functions behind API Gateway for customer registration, product retrieval, and order placement
 - Pulled Shopify data through its GraphQL API and stored orders in DynamoDB
 
-**Software Engineering Intern, ITG Software** (Fall 2024)  
-- Implemented 10+ features in a React Native e-commerce app using TypeScript and Redux
-- Worked through pull requests and code reviews with a senior engineer
+**Software Engineering Intern, ITG Software** (Sep–Dec 2024)  
+- Implemented 10+ features in a React Native e-commerce app using Redux, including checkout, filtering, sorting, and search
+- Worked through code reviews, merges, and bug fixes with a senior engineer
 
-**IT Operations Unit, Omantel** (Summer 2023)  
+**Software Engineering Intern, ITG Software** (Jan–May 2024)  
+- Built a web application with HTML, CSS, and JavaScript, then extended it with React, Bootstrap, Sass, and Material UI
+- Customized and integrated cartridges in Salesforce SFRA
+
+**IT Operations Unit Intern, Omantel** (May–Jul 2023)  
 - Gave IT support at headquarters as part of a team of about 10
+- Troubleshot application errors and installed software
 - Helped train four new interns
+
+**Software Engineering Intern, ITG Software** (Aug–Nov 2022)  
+- Built a console-based library system, then moved its storage from files to a MySQL database
+- Rebuilt it as a JSP/servlet web app, learning sessions, login handling, and the HTTP request-response cycle
 
 ### Education
 
