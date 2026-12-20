@@ -1,104 +1,131 @@
-
 <div align="center">
 
 # Luqman Al Hasni
 
-**Software Engineer · Application Development · Applied AI**
+**Software Engineer · Backend Development · AI & LLMs · Cybersecurity**
 
-Computer Science graduate · University of Cincinnati · Magna Cum Laude
+Computer Science graduate · University of Cincinnati · Magna Cum Laude, 2026
 
-[LinkedIn](https://www.linkedin.com/in/luqman-alhasni/) · [GitHub](https://github.com/luq101man18)
+[LinkedIn](https://www.linkedin.com/in/luqman-alhasni/) · [GitHub](https://github.com/luq101man18) · [Email](mailto:alhasniluqman@gmail.com)
 
 </div>
 
 ## About Me
 
-Computer Science graduate with hands-on experience in mobile application development, backend functionality, web development, and IT operations. I've worked on e-commerce applications, database-driven web applications, and an AI-assisted reverse-engineering project.
+I'm a Computer Science graduate from the University of Cincinnati (Magna Cum Laude, 2026). Over the past few years I've studied and worked across many areas of computer science, from software development and databases to networking, cybersecurity, and artificial intelligence.
 
-## Technologies & Tools
+This page collects some of the technologies I've worked with, projects I've built, and things I've explored along the way.
+
+## What I've Worked With
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,php,arduino&perline=6" alt="Programming languages" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,php&perline=7" alt="Programming languages" />
 </p>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,redux,jquery,bootstrap&perline=8" alt="Web and application development" />
+  <img src="https://skillicons.dev/icons?i=react,redux,html,css,nodejs,flask&perline=6" alt="Web and mobile development" />
 </p>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,aws,pytorch,flask,git,github&perline=7" alt="Databases, tools, and frameworks" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,dynamodb,aws,graphql&perline=5" alt="Databases, cloud and APIs" />
 </p>
 
-**Also used:** JSP, Servlets, Shopify API, GraphQL, DynamoDB, AWS Lambda, API Gateway, and Streamlit.
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,git,github,pytorch&perline=4" alt="Tools" />
+</p>
 
-## Selected Projects
+| Area | Technologies |
+| --- | --- |
+| **Languages** | Python, Java, C / C++, JavaScript / TypeScript, PHP, SQL |
+| **Web & Mobile** | React, React Native, Redux, HTML / CSS, Node.js, Flask |
+| **Databases** | MySQL, MongoDB, DynamoDB |
+| **Cloud & APIs** | AWS Lambda, API Gateway, Shopify API, GraphQL, REST APIs |
+| **Other Areas & Tools** | Linux, Operating Systems, Computer Networking, Network Security, Cybersecurity, AI & LLMs, OutSystems 11, Git & GitHub, Ghidra, Ollama |
+
+## Projects & Work
 
 <details>
-<summary><strong>MalAI — AI-assisted Reverse Engineering</strong> · Spring 2026</summary>
+<summary><strong>MalAI — AI-Assisted Decompilation</strong> · Senior Design Project · Spring 2026</summary>
 
-Integrated a fine-tuned DeepSeek-Coder 6.7B language model into Ghidra to generate more readable, semantically accurate decompiled C code, supporting reverse-engineering and malware-analysis workflows.
+A project exploring how large language models can make decompiled code easier to understand. A fine-tuned DeepSeek Coder 6.7B model is integrated with Ghidra to produce more readable, semantically accurate C code from decompiled binaries.
 
-**Tools:** Python · PyTorch · DeepSeek-Coder · Ghidra
+- DeepSeek Coder with PyTorch and LoRA fine-tuning
+- Ghidra integration
+- Assembly and decompiled C code
+- Built on LLM4Decompile research
+
+**Technologies:** Python · PyTorch · Ghidra · DeepSeek Coder
 
 </details>
 
 <details>
-<summary><strong>E-commerce Application</strong> · Fall 2024</summary>
+<summary><strong>Mobile E-Commerce Application</strong> · ITG Software Engineering Internship</summary>
 
-Developed a React Native e-commerce application with Redux state management and implemented more than 10 features, including checkout, filtering, sorting, and search. Collaborated with a senior software engineer on code reviews, feature integration, and bug fixes.
+Worked on a React Native e-commerce application.
 
-**Tools:** React Native · Redux · JavaScript · Shopify API
+- Implemented 10+ application features
+- Worked with TypeScript and Redux
+- Used Git and GitHub for collaboration
+- Participated in code reviews
+
+**Technologies:** React Native · TypeScript · Redux
 
 </details>
 
 <details>
-<summary><strong>Mini Facebook</strong> · Summer 2024</summary>
+<summary><strong>Serverless E-Commerce Backend</strong> · ITG Software Engineering Internship</summary>
 
-Built a database-driven social media website where users could post, comment, and update their credentials, with an administration page for activating and deactivating accounts.
+Backend functionality connecting Shopify with AWS.
 
-**Tools:** LAMP stack · PHP · SQL · HTML · CSS
+- Developed eight AWS Lambda functions and API Gateway endpoints
+- Customer registration, product retrieval, and order placement
+- Integrated Shopify APIs using GraphQL
+- Used DynamoDB to store customer orders
+
+**Technologies:** JavaScript · AWS Lambda · API Gateway · DynamoDB · GraphQL
+
+</details>
+
+<details>
+<summary><strong>OutSystems Applications</strong></summary>
+
+Database-driven applications built with OutSystems 11.
+
+- Reactive Web Applications
+- Aggregates and Advanced SQL
+- Client-side and server-side actions
+- Dropdowns and data filtering
+- Working with multiple database entities
+- Application workflows and approval logic
+
+**Technologies:** OutSystems 11 · SQL
+
+</details>
+
+<details>
+<summary><strong>Mini Facebook</strong> · University Project · Summer 2024</summary>
+
+A basic social networking application built for university coursework. Users can post, comment, and update their credentials, and an admin page lets the admin activate or deactivate accounts.
+
+**Technologies:** PHP · MySQL · HTML · CSS · JavaScript
 
 </details>
 
 ## Experience
 
-### ITG Software, Inc. — Software Engineer Intern
-**Summer 2025 · Backend functionality**
+**ITG Software — Software Engineering Intern**  
+Software engineering rotations covering React Native development, backend development, AWS, and API integrations.
 
-- Developed eight AWS Lambda functions with API Gateway endpoints for customer registration, product retrieval, and order placement.
-- Integrated Shopify data using GraphQL queries.
-- Used DynamoDB to store customer orders and support order verification.
-
-**Tools:** AWS Lambda · API Gateway · Shopify API · GraphQL · DynamoDB
-
-### ITG Software, Inc. — Software Engineer Intern
-**Fall 2024 · Mobile application development**
-
-- Developed a React Native e-commerce application using Redux.
-- Implemented 10+ features, including checkout, filtering, sorting, and search.
-- Collaborated with a senior engineer on reviews, merges, and bug fixes.
-
-**Tools:** React Native · Redux · JavaScript
-
-### Omantel — IT Operations Unit
-**Summer 2023**
-
-- Provided IT support for a headquarters serving more than 3,000 staff members.
-- Worked with a team of approximately 10 IT professionals to resolve technical issues.
-- Mentored and trained four individuals in IT support responsibilities.
-
-### ITG Software, Inc. — Software Engineering Intern
-**Fall 2022 · Web and database development**
-
-- Worked with databases and console-based applications.
-- Developed database-backed solutions to replace file-based storage.
-- Gained experience with web development, JSPs, and servlet-based applications.
+**Omantel — IT Support Co-op (IT Operations Unit)** · Summer 2023  
+Provided IT support at a headquarters of more than 3,000 staff with a team of about 10, and helped onboard and mentor four new interns.
 
 ## Education
 
-**University of Cincinnati**  
-Bachelor of Science in Computer Science · Spring 2026
+**University of Cincinnati** — B.S. Computer Science · Graduated Spring 2026  
+GPA 3.83 · Magna Cum Laude · Dean's List 2021–2026
 
-Relevant coursework: Deep Learning, Software Engineering, Database Design and Development, Network Security, and Design and Analysis of Algorithms.
+Topics studied: Data Structures and Algorithms, Object-Oriented Programming, Software Engineering, Database Systems, Operating Systems, Computer Networking, Network Security, Cyber Defence, Machine Learning, Deep Learning.
 
----
+## Currently Interested In
+
+Software engineering · Backend development · AI and LLMs · Cybersecurity · Reverse engineering · Systems and low-level computing · Building useful software and developer tools
