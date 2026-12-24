@@ -58,9 +58,4 @@ My internship experience at Oman Airports includes contributing to the developme
 **University of Cincinnati**, B.S. Computer Science (2026)  
 GPA 3.83, Magna Cum Laude
 
-### Certifications
-
-- OutSystems Associate Reactive Developer (O11), 2024
-- Salesforce Certified B2C Commerce Developer, 2025
-
 **Languages:** English (fluent), Arabic (native)
